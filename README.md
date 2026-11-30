@@ -6,7 +6,7 @@ In September 2019 Montréal introduced a modest registration requirement for
 Airbnb hosts. This repository treats that as a natural experiment and estimates
 its effect with difference-in-differences.
 
-**Headline result:** the policy is associated with roughly **645–660 fewer
+**Headline result:** the policy is associated with roughly **645–659 fewer
 listings** in Montréal relative to the control city, significant at the 1% level
 and stable across all four specifications.
 
@@ -28,7 +28,7 @@ progressively; month dummies enter in the fourth.
 - [InsideAirbnb](http://insideairbnb.com/) — monthly listing-level snapshots,
   differential calendar data and cumulative review data for multiple cities.
 - The Internet Archive — used to backfill months missing from InsideAirbnb's
-  current index.
+  current index (see the Data Sources slide of the presentation).
 
 ## What's in here
 
